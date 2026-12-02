@@ -32,8 +32,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://files.pythonhosted.org/packages/d4/8d/5e43d9584b3b3591a6f9b68f755a4da879a59712981ef5ad2a0ac1379f7a/bcrypt-5.0.0-cp39-abi3-manylinux_2_34_x86_64.whl
-        sha256: 611f0a17aa4a25a69362dcc299fda5c8a3d4f160e2abb3831041feb77393a14a
+        url: https://files.pythonhosted.org/packages/3b/ea/63cd38fe774eb32fdbcce1891e78881d9aa76c559f1e14b3fb7cc4009aac/bcrypt-5.1.0-cp39-abi3-manylinux_2_34_x86_64.whl
+        sha256: af2ca94022c194383f2ce348b865b263d9da264e410333126cb3967698f2b638
         x-checker-data:
           name: bcrypt
           packagetype: bdist_wheel
@@ -42,8 +42,8 @@ modules:
       - type: file
         only-arches:
           - aarch64
-        url: https://files.pythonhosted.org/packages/ac/31/79f11865f8078e192847d2cb526e3fa27c200933c982c5b2869720fa5fce/bcrypt-5.0.0-cp39-abi3-manylinux_2_34_aarch64.whl
-        sha256: edfcdcedd0d0f05850c52ba3127b1fce70b9f89e0fe5ff16517df7e81fa3cbb8
+        url: https://files.pythonhosted.org/packages/e9/cb/96db0d3551471fcf132980b3e7fc5f78b7c6f404b143db37e7309fe1169c/bcrypt-5.1.0-cp39-abi3-manylinux_2_34_aarch64.whl
+        sha256: 14a693a7c6923afb74ace3a41e248bc4df472e89bd84008cd5e8f97f2bfd0138
         x-checker-data:
           name: bcrypt
           packagetype: bdist_wheel
@@ -206,8 +206,8 @@ modules:
           name: charset_normalizer
           type: pypi
       - type: file
-        url: https://files.pythonhosted.org/packages/32/91/30151a39f7570f448ed84529390628a651d7f27c87d73c9b887f8189695e/docutils-0.23-py3-none-any.whl
-        sha256: 25d013af9bf23bc1c7b2b093dff4208166c53a94786c9e447808335ef1185fea
+        url: https://files.pythonhosted.org/packages/be/fd/feddc9e9b09e73ae49bca0e684b3ac24527e8d14b19acdebb5d9ca25599d/docutils-0.23.1-py3-none-any.whl
+        sha256: 08633ce67a7bf227823a363043f0b0e7b6d731e473276349f3a44f5cba39b0e4
         x-checker-data:
           name: docutils
           packagetype: bdist_wheel
