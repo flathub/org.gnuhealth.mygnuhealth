@@ -370,8 +370,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://files.pythonhosted.org/packages/1d/f2/1371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-        sha256: e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d
+        url: https://files.pythonhosted.org/packages/7e/01/a8935c0212a328abbd18ad4b7b5fcdc43f0a19cdb91e3a38d02f56992050/pillow-13.1.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+        sha256: 97465538775f73884e695ea5c8ced4bbd7326ca4b54ba693d3f1079a60664f98
         x-checker-data:
           name: pillow
           packagetype: bdist_wheel
@@ -380,15 +380,15 @@ modules:
       - type: file
         only-arches:
           - aarch64
-        url: https://files.pythonhosted.org/packages/83/16/b603274617b3e6728da3a0133d4fba1ea8d7fbe0c4ea5fef9cbffa398b8b/pillow-13.0.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
-        sha256: 5933fcea5a5ba64c686f55c886a115cbfd92f2900460784a1e79909fdbafd7b6
+        url: https://files.pythonhosted.org/packages/f1/e2/a811f13374eda3aa53661bbe628c30dfd70b63f105153ff907fb4c64c179/pillow-13.1.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl
+        sha256: ce7d9df30b11814df9f3c7e120cd5268fbcf54e1bc2bdaa8fb99011ad3969569
         x-checker-data:
           name: pillow
           packagetype: bdist_wheel
           type: pypi
       - type: file
-        url: https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl
-        sha256: a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
+        url: https://files.pythonhosted.org/packages/cc/88/e9432f1d81b57f103f0e83fe3885d095a3aea1ca4fc361f2411bbf0e3b58/pycparser-3.13-py3-none-any.whl
+        sha256: 45f3f62c019d9db141bffdf06f487b8c9407ba655e03e2718ef4e7f9b53b71d0
         x-checker-data:
           name: pycparser
           packagetype: bdist_wheel
